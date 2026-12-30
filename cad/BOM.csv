@@ -1,0 +1,13 @@
+part,qty,candidate,volume_each_mm3,exploded_dz_mm
+body,1,316L,52559.6602,0
+seat,1,PEEK,131.9469,-12
+poppet,1,316L,94.2478,-24
+stem,1,17-4PH,56.5487,-45
+guide,1,bronze,1425.639,13
+face_seal,1,FKM,96.2286,10
+diaphragm,1,301 spring,415.6327,16
+button,1,316L,304.7345,23
+spring,1,17-7PH,767.4599,30
+bonnet,1,316L,17962.9985,64
+bolt,6,A4,580.8669,81
+nut,6,A4,116.0114,-14

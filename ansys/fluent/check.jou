@@ -1,0 +1,3 @@
+/file/read-mesh seat2.msh
+/mesh/check
+/mesh/size-info

@@ -1,0 +1,18 @@
+ID,requirement,calculation,CAD,case,criterion,actual,status
+F1,flow capacity,model.flow,4 mm seat,corners 27 cases at 90 um,>=0.30 g/s,minimum 0.47238 g/s,PASS
+F2,steady regulation,model.pressure,seat and spring,corners at 0.30 g/s,185 to 215 kPa abs,198.52 to 207.35 kPa,PASS
+F3,choking consistency,stations.py,curtain,300 K 40 um,agreement within 1e-12 kg/s,3 of 3,PASS
+F4,3D loss and discharge coefficient,balance.py,wetted STEP,Fluent,imbalance below 0.1% and flow change below 2%,no solve,UNRESOLVED
+M1,ring numerical verification,wall,body annulus,plane stress FE128,hoop within 0.2% of Lame,1.12835 vs 1.12669 MPa,PASS
+M2,plate numerical verification,plate,diaphragm,Kirchhoff FE128,peak within 0.2% of analytic,213.243 vs 213.331 MPa,PASS
+M3,spring clearance,checks,8 turns,maximum lift,positive solid clearance,7.51 mm,PASS
+M4,fatigue and seat life,spring and plate,spring and diaphragm,cyclic,approved fatigue data required,2.814 MPa spring amplitude only,UNRESOLVED
+M5,body and retaining hardware,checks,ports and M4 pattern,3D preload and pressure,approved local stress margins,nominal bolt 123.56 MPa only,UNRESOLVED
+M6,stem stability,Euler,stem,14 mm effective span,Euler load above preload,7633 N vs 47.4 N,PASS
+T1,thermal and tolerance variation,checks,seat to button,20 K offset,worst case below 40 um bias,14 um plus 4.48 um single member,PASS
+T2,seal compression,groove,face seal,closed,positive squeeze,20% geometric squeeze,PASS
+D1,nominal local stability,transient,button and spring,25 Ns/m,all real parts negative,largest -8.099 per s,PASS
+D2,robustness,transient,button and spring,0.05 to 25 Ns/m,all sampled cases stable,unstable at 0.05 and 0.1,FAIL
+D3,time refinement,run,receiver model,50 percent step,max pressure change below 0.1 Pa,below 1e-7 Pa,PASS
+C1,neutral export,build.py,12 part types,STEP round trip,valid 22 solids and volume agreement on parts within 0.1%,22 valid,PASS
+C2,native constraints,place.py,NX assembly,DOF audit,only intended travel before fixing bias,not executed,UNRESOLVED

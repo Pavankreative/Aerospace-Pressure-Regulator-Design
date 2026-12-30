@@ -1,0 +1,15 @@
+test_corners (test_reg.Verification.test_corners) ... ok
+test_force (test_reg.Verification.test_force) ... ok
+test_gas (test_reg.Verification.test_gas) ... ok
+test_invalid (test_reg.Verification.test_invalid) ... ok
+test_plate (test_reg.Verification.test_plate) ... ok
+test_ring (test_reg.Verification.test_ring) ... ok
+test_sonic (test_reg.Verification.test_sonic) ... ok
+test_spring (test_reg.Verification.test_spring) ... ok
+test_step (test_reg.Verification.test_step) ... ok
+test_subcritical (test_reg.Verification.test_subcritical) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 2.173s
+
+OK

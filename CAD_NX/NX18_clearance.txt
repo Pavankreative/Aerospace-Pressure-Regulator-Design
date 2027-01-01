@@ -1,0 +1,66 @@
+﻿Clearance Analysis Run --
+Date and Time:                       1-Jan-2027 19:57:28
+Part: N2_R03_work.prt (local path removed)
+Clearance Analysis Name:            R03_CLOSED
+Version:                            5
+Mode:                               Solid-based
+Report File:                        
+
+Summary --
+Total Objects:                      22
+Total Pairs:                        231
+Checked Pairs:                      231
+Excluded Pairs:                     0
+Objects Changed Since Last Run:     0
+Pairs Changed Since Last Run:       0
+Total Interferences:                ****** 37 ******
+Total Hard Interferences:           0
+Total Soft Interferences:           11
+Total Touching Interferences:       26
+Total Containment Interferences:    0
+Total New Interferences:            0
+New Hard Interferences:             0
+New Soft Interferences:             0
+New Touching Interferences:         0
+New Containment Interferences:      0
+Total Run Time:                     0:00:01
+
+Number Object1         Object2         Type  Point1                                Point2                                New? Text 
+------ --------------- --------------- ----- ------------------------------------- ------------------------------------- ---- ---- 
+000001 nut (449)       bolt (454)      Touch -2.0000e+00  -2.5000e+01  -2.6000e+01 -2.0000e+00  -2.5000e+01  -2.6000e+01 No        
+000002 bonnet (71)     bolt (467)      Touch -2.3851e+01  -1.2500e+01   5.3000e+00 -2.3851e+01  -1.2500e+01   5.3000e+00 No        
+000003 bonnet (71)     spring (240)    Soft   6.0108e+00   7.3664e-11   2.4300e+01  6.0108e+00   7.3664e-11   2.4300e+01 No        
+000004 bonnet (71)     bolt (441)      Touch  2.4651e+01  -1.4232e+01   5.3000e+00  2.4651e+01  -1.4232e+01   5.3000e+00 No        
+000005 bonnet (71)     bolt (480)      Touch -2.4651e+01   1.4232e+01   5.3000e+00 -2.4651e+01   1.4232e+01   5.3000e+00 No        
+000006 bonnet (71)     diaphragm (215) Touch -1.8000e+01  -2.2044e-15   3.0000e-01 -1.8000e+01  -2.2044e-15   3.0000e-01 No        
+000007 bonnet (71)     bolt (364)      Touch -2.2000e+00   2.5000e+01   5.3000e+00 -2.2000e+00   2.5000e+01   5.3000e+00 No        
+000008 bonnet (71)     bolt (454)      Touch -2.2000e+00  -2.5000e+01   5.3000e+00 -2.2000e+00  -2.5000e+01   5.3000e+00 No        
+000009 bonnet (71)     bolt (428)      Touch  1.9451e+01   1.2500e+01   5.3000e+00  1.9451e+01   1.2500e+01   5.3000e+00 No        
+000010 guide (225)     stem (245)      Soft  -1.0500e+00   1.1155e-15  -9.0000e+00 -1.0000e+00   1.0623e-15  -9.0000e+00 No        
+000011 nut (423)       bolt (428)      Touch  1.9651e+01   1.2500e+01  -2.6000e+01  1.9651e+01   1.2500e+01  -2.6000e+01 No        
+000012 button (210)    spring (240)    Soft   5.9911e+00   2.2783e-15   2.3000e+00  5.9911e+00   2.2783e-15   2.3000e+00 No        
+000013 button (210)    diaphragm (215) Touch -1.7450e-16   1.8461e-16   3.0000e-01 -1.7450e-16   1.8461e-16   3.0000e-01 No        
+000014 nut (462)       bolt (467)      Touch -2.3651e+01  -1.2500e+01  -2.6000e+01 -2.3651e+01  -1.2500e+01  -2.6000e+01 No        
+000015 nut (436)       bolt (441)      Touch  1.9651e+01  -1.2500e+01  -2.6000e+01  1.9651e+01  -1.2500e+01  -2.6000e+01 No        
+000016 diaphragm (215) face_seal (220) Soft   1.9214e+01   3.3667e+00   0.0000e+00  1.9214e+01   3.3667e+00  -1.9992e-05 No        
+000017 diaphragm (215) stem (245)      Touch  4.2343e-17  -3.2234e-17   0.0000e+00  4.2343e-17  -3.2234e-17   0.0000e+00 No        
+000018 bolt (364)      nut (369)       Touch -2.0000e+00   2.5000e+01  -2.6000e+01 -2.0000e+00   2.5000e+01  -2.6000e+01 No        
+000019 poppet (230)    seat (235)      Touch -2.0000e+00   1.3323e-16  -1.6000e+01 -2.0000e+00   1.3323e-16  -1.6000e+01 No        
+000020 poppet (230)    stem (245)      Touch  1.0000e+00   1.1102e-16  -1.8000e+01  1.0000e+00   1.1102e-16  -1.8000e+01 No        
+000021 nut (475)       bolt (480)      Touch -2.3651e+01   1.2500e+01  -2.6000e+01 -2.3651e+01   1.2500e+01  -2.6000e+01 No        
+000022 body (25)       nut (449)       Touch -2.2000e+00  -2.5000e+01  -2.6000e+01 -2.2000e+00  -2.5000e+01  -2.6000e+01 No        
+000023 body (25)       guide (225)     Touch -1.8000e+01   0.0000e+00  -7.0000e+00 -1.8000e+01   0.0000e+00  -7.0000e+00 No        
+000024 body (25)       nut (423)       Touch  1.8651e+01   1.0768e+01  -2.6000e+01  1.8651e+01   1.0768e+01  -2.6000e+01 No        
+000025 body (25)       bolt (467)      Soft  -2.3851e+01  -1.2500e+01  -2.6000e+01 -2.3651e+01  -1.2500e+01  -2.6000e+01 No        
+000026 body (25)       bolt (441)      Soft   1.9451e+01  -1.2500e+01  -2.6000e+01  1.9651e+01  -1.2500e+01  -2.6000e+01 No        
+000027 body (25)       face_seal (220) Soft   1.9201e+01   3.3646e+00  -8.0000e-01  1.9201e+01   3.3646e+00  -7.9998e-01 No        
+000028 body (25)       nut (369)       Touch  6.7408e-31   2.1536e+01  -2.6000e+01  6.7408e-31   2.1536e+01  -2.6000e+01 No        
+000029 body (25)       nut (462)       Touch -1.8651e+01  -1.0768e+01  -2.6000e+01 -1.8651e+01  -1.0768e+01  -2.6000e+01 No        
+000030 body (25)       seat (235)      Touch  5.0000e+00   0.0000e+00  -1.6000e+01  5.0000e+00   0.0000e+00  -1.6000e+01 No        
+000031 body (25)       nut (436)       Touch  1.8651e+01  -1.0768e+01  -2.6000e+01  1.8651e+01  -1.0768e+01  -2.6000e+01 No        
+000032 body (25)       bolt (480)      Soft  -2.3851e+01   1.2500e+01  -2.6000e+01 -2.3651e+01   1.2500e+01  -2.6000e+01 No        
+000033 body (25)       diaphragm (215) Touch -1.8700e+01  -2.4651e-15   0.0000e+00 -1.8700e+01  -2.4651e-15   0.0000e+00 No        
+000034 body (25)       bolt (364)      Soft  -2.2000e+00   2.5000e+01  -2.6000e+01 -2.0000e+00   2.5000e+01  -2.6000e+01 No        
+000035 body (25)       bolt (454)      Soft   2.2000e+00  -2.5000e+01  -1.3000e+01  2.0000e+00  -2.5000e+01  -1.3000e+01 No        
+000036 body (25)       bolt (428)      Soft   1.9451e+01   1.2500e+01  -2.6000e+01  1.9651e+01   1.2500e+01  -2.6000e+01 No        
+000037 body (25)       nut (475)       Touch -1.8651e+01   1.0768e+01  -2.6000e+01 -1.8651e+01   1.0768e+01  -2.6000e+01 No        
